@@ -1,0 +1,51 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url(./picture/circleballon.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.clock{
+  font-family: sans-serif;
+  color: rgb(7, 94, 7);
+  font-size: 5rem;
+}
+.date{
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 25px;
+  color: rgb(4, 73, 4);
+}
+@media(max-width: 600px){
+  .clock{
+    font-size: 3rem;
+  }
+  .date{
+    font-size: 1.2rem;
+
+  }
+}
+.clock .time, .clock .date{
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px 40px;
+  border-radius: 45%;
+  border: 1px solid green;
+
+  /* SMALL SHADOW */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.671);
+
+  text-align: center;
+}
+.clock .time{
+  font-weight: bold;
+
+}
