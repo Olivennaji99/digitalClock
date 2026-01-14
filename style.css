@@ -37,7 +37,7 @@ body{
 .clock .time, .clock .date{
   background: rgba(255, 255, 255, 0.85);
   padding: 20px 40px;
-  border-radius: 45%;
+  border-radius: 70px;
   border: 1px solid green;
 
   /* SMALL SHADOW */
